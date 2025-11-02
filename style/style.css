@@ -1,0 +1,696 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{ 
+    font-family: "Fira Sans", sans-serif;
+} 
+*{margin: 0%; padding: 0%;
+}
+
+.bd{
+    border: none;
+width: 178px; height: 30px;
+color: rgba(14, 14, 14, 1);
+font-size: 26px;
+font-weight: 700;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left;
+margin-top: 25px;margin-left: 128px;
+}
+.btn1{
+    color: rgba(0, 106, 80, 1);
+font-size: 14px;
+font-weight: 600;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left;
+width: 45px;
+height: 18px;
+box-sizing: border-box;
+border: .8px solid rgba(0, 106, 80, 1);
+border-radius: 6px;
+padding: 12px 24px 12px 24px;
+width: 93px;
+height: 42px;
+margin-top: 19px; margin-right: 128px;
+background: none;
+cursor: pointer;
+}
+.btn1:hover {background-color: white;}
+.sec1{
+    display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+gap: 38; 
+}
+.sec2{ 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-radius: 19px;
+background: rgba(198, 228, 214, 1);
+max-width: 1024px; max-height: 448px;
+margin-top: 40px; margin-left: 128px; margin-right: 128px; margin-bottom: 64px;
+padding: 64px 80px 64px 80px;
+gap: 50px;
+}
+.subtitle{
+     color: rgba(14, 14, 14, 0.5);
+     margin-bottom: 13px;
+
+font-family: Fira Sans;
+font-size: 19px;
+font-weight: 500;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left;
+}
+.title{
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 45px;
+font-weight: 700;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left;
+max-height: 160px;max-width: 498px;
+margin-bottom: 19px;
+}
+img{
+    max-width: 320px; max-height: 380px;
+}
+.btn2{
+    color: rgba(255, 255, 255, 1);
+
+font-family: Fira Sans;
+font-size: 14px;
+font-weight: 600;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left;
+padding: 14px 28px 14px 28px;
+border-radius: 6px;border: none;
+background: rgba(0, 106, 80, 1);
+cursor: pointer;
+}
+.btn2:hover{background-color:burlywood;
+
+}
+.title2{
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 32px;
+font-weight: 700;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left; max-width: 1024px; max-height: 38px;margin-left: 128px; margin-right: 128px;
+margin-top: 64px; margin-bottom: 27px;
+}
+.card-icon{
+    max-width: 51px; max-height: 51px;
+}
+.innovation{
+    max-width: 203px; max-height: 19px;
+    color: rgba(14, 14, 14, 0.8);
+font-family: Fira Sans;
+font-size: 16px;
+font-weight: 700;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left; margin-top: 19px;margin-bottom: 10px;
+}
+.Dolor{
+    
+    color: rgba(14, 14, 14, 0.7);
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+text-align: left;
+}   
+.card1,.card2,.card3,.card4
+{
+    box-sizing: border-box;
+border: .8px solid rgba(14, 14, 14, 0.15);
+border-radius: 13px;
+background: rgba(255, 255, 255, 1);
+max-width: 242px; max-height: 195px; padding: 19px;
+}
+.cards{
+    display: flex;
+flex-direction:row;
+justify-content:flex-start;
+align-items:flex-start;
+gap:19px;margin-left: 128px;margin-right: 128px;margin-bottom: 64px;
+}
+.title3{
+    max-width: 1024px; max-height: 38px;color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 32px;
+font-weight: 700;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left; margin-bottom: 19px; margin-left: 128px;
+}
+.bd2{
+    margin-bottom: 27px; margin-left: 128px;
+    color: rgba(14, 14, 14, 0.7);
+
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: left;
+max-width: 1024px; max-height: 38px;
+}
+.cardsec1{
+padding: 25px;
+box-sizing: border-box;
+border-radius: 13px;
+background: rgba(84, 144, 245, 0.2); max-width: 329px; max-height: 260px;
+}
+.cardicon2{
+    max-width: 51px; max-height: 51px; margin-bottom: 19px;
+}
+.digital, .green, .modern{
+    max-width: 278px; max-height: 19px;color: rgba(14, 14, 14, 0.8);
+
+font-family: Fira Sans;
+font-size: 16px;
+font-weight: 700;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left;
+margin-bottom: 10px;
+}
+.creating, .invest{
+    color: rgba(14, 14, 14, 0.7);
+
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: left;max-width: 278px; max-height: 58px; margin-bottom: 30px;
+}
+.btn3{
+    color: rgba(255, 255, 255, 1);
+font-family: Fira Sans;
+font-size: 12px;
+font-weight: 600;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left;max-width: 66px; max-height: 15px;border: none; cursor: pointer;
+border-radius: 6px;
+background: rgba(84, 144, 245, 1); max-width: 98px; max-height: 33px;
+padding: 9px 16px 9px 16px;
+}
+.btn3:hover{background-color: burlywood;}
+
+.btn4{
+color: rgba(255, 255, 255, 1);
+font-family: Fira Sans;
+font-size: 12px;
+font-weight: 600;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left;max-width: 66px; max-height: 15px;border: none; cursor: pointer;
+border-radius: 6px;
+background: rgba(9, 161, 92, 1); max-width: 98px; max-height: 33px;
+padding: 9px 16px 9px 16px;
+}
+.btn4:hover{background-color: burlywood;}
+.cardsec2{
+padding: 25px;
+box-sizing: border-box;
+border-radius: 13px;
+background: rgba(198, 228, 214, 1); max-width: 329px; max-height: 260px;
+}
+.btn5{
+ color: rgba(255, 255, 255, 1);
+font-family: Fira Sans;
+font-size: 12px;
+font-weight: 600;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left;max-width: 66px; max-height: 15px;border: none; cursor: pointer;
+border-radius: 6px;
+background: rgba(255, 194, 57, 1); max-width: 98px; max-height: 33px;
+padding: 9px 16px 9px 16px;   
+}
+.btn5:hover{background-color: burlywood;}
+.cardsec3{
+    padding: 25px;
+box-sizing: border-box;
+border-radius: 13px;
+background: rgba(247, 235, 207, 1); max-width: 329px; max-height: 260px;
+}
+.cotation{
+    width: 51px; height: 51px;
+    position: absolute;top: 18px; left: 19px; z-index:2;
+}
+.lorem{
+    margin-bottom: 10px;
+    color: rgba(14, 14, 14, 0.8);
+
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+line-height: 19px;
+letter-spacing: 0%;
+text-align: left; max-width: 986px;height: 77px;
+position: relative;
+z-index: 1;
+}
+.dr{
+    max-width: 986px; max-height: 19px;color: rgba(14, 14, 14, 0.8);
+
+font-family: Fira Sans;
+font-size: 16px;
+font-weight: 600;
+line-height: 19px;
+letter-spacing: 0%;
+text-align: left;margin-bottom: 3px;
+}
+.chief{
+    max-width: 986px; max-height: 19px;
+    color: rgba(14, 14, 14, 0.6);
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+line-height: 19px;
+letter-spacing: 0%;
+text-align: left;
+}
+.dr2{
+    max-width: 1024px;max-height: 205px;
+    padding: 38px 19px 38px 19px;box-sizing: border-box;
+border: .8px solid rgba(14, 14, 14, 0.15);
+border-radius: 13px;
+background: rgba(255, 255, 255, 1);margin-bottom: 64px;margin-left: 128px; margin-right: 128px;
+position: relative; overflow: visible;
+}
+.title4{
+    color: rgba(14, 14, 14, 1);
+font-family: Fira Sans;
+font-size: 32px;
+font-weight: 700;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left; max-width: 1024px; max-height: 38px;
+margin-top: 64px; margin-bottom: 19px; margin-left: 128px;
+}
+table{
+    border-collapse: collapse;
+    min-width: 954px;
+   
+}
+td{
+    box-sizing: border-box;
+border: 1px solid rgba(14, 14, 14, 0.15);
+padding: 19px;
+text-align: left;
+}
+th{
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 20px;
+font-weight: 600;
+text-align: left;
+box-sizing: border-box;
+border: 1px solid rgba(14, 14, 14, 0.15);
+background: rgba(198, 228, 214, 1);
+padding: 19px;
+}
+
+.btntb{
+    box-sizing: border-box;
+border: .8px solid rgba(14, 14, 14, 1);
+border-radius: 3px;
+background: rgba(198, 228, 214, 1); 
+padding: 8px 11px 8px 11px;
+color: rgba(14, 14, 14, 1);
+min-width: 200px;
+    height: 35px;
+ display:inline-flex;
+    align-items: center;   
+    justify-content: center;
+    gap: 8px;                  
+    cursor: pointer;
+
+}
+.btntb:hover{
+    background-color: burlywood;
+}
+.frame{
+    max-width: 19px; height: auto;
+}
+.btnp{
+    font-family: Fira Sans;
+font-size: 14px; 
+font-weight: 500;
+}
+.bb{
+    color: rgba(14, 14, 14, 1);
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 600;
+}
+.tbwrap{
+    border-radius: 13px;
+background-color:white;
+padding: 27px;
+max-width: 1024px; max-height: 327px;margin-left: 128px;margin-right: 128px;
+margin-bottom: 64px;
+}
+
+.frame {
+    width: 20px;
+    height: auto;
+}
+.tbwrap td:has(.btntb)
+{
+  text-align: center;
+}
+.rec{
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 32px;
+font-weight: 700;
+text-align: left;
+margin-bottom: 19px; margin-left: 128px;
+}
+.pbd{
+    color: rgba(14, 14, 14, 0.7);
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+text-align: left;
+margin-left: 128px; margin-bottom: 26px;
+width: 1024px;
+}
+.sate1{
+    border-radius: 19px;
+    width: 326px;
+    height: 244px;
+}
+.titlecard1{
+    color: rgba(14, 14, 14, 0.8);
+font-family: Fira Sans;
+font-size: 25px;
+font-weight: 700;
+text-align: left;
+}
+.al1{
+    width: 107px; height: 32px;margin-top: 10px;
+    margin-bottom: 10px;
+}
+.date1{
+    color: rgba(14, 14, 14, 0.7);
+
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+display: flex;
+gap: 12px;
+margin-bottom: 10px;
+}
+.not1{
+    color: rgba(14, 14, 14, 0.7);
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+text-align: left;;
+margin-bottom: 26px;
+width: 595px;
+}
+.btncd1{
+    color: rgba(255, 255, 255, 1);
+
+font-family: Fira Sans;
+font-size: 12px;
+font-weight: 600;
+text-align: left;
+border-radius: 6px;
+background: rgba(0, 106, 80, 1);
+padding: 10px 20px;
+width: 103px; height: 38px;
+border: none;
+cursor: pointer;
+}
+.btncd1:hover{
+    background-color: burlywood;
+}
+.containercard1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    vertical-align: center;
+    gap: 27px;
+    max-height: 322px; width: 930px;
+    border-radius: 19px;
+background: white;
+padding: 38px; margin-bottom: 19px;margin-right: 128px;
+margin-left: 128px;
+}
+.containercard2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    vertical-align: center;
+    gap: 27px;
+    max-height: 322px; width: 930px;
+    border-radius: 19px;
+background: white;
+padding: 38px; margin-bottom: 64px;margin-right: 128px;
+margin-left: 128px;
+}
+.titled{
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 32px;
+font-weight: 700;
+text-align: center;margin-bottom: 19px;
+}
+.db{
+    color: rgba(14, 14, 14, 0.7);
+
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+text-align: center;
+width: 883px; height: 38px;
+margin-left: 185px;
+margin-bottom: 27px;
+}
+.minicard1{
+    color: rgba(14, 14, 14, 0.8);
+font-family: Fira Sans;
+font-size: 32px;
+font-weight: 700;
+text-align: left;
+box-sizing: border-box;
+border: 1px solid rgba(14, 14, 14, 0.15);
+border-radius: 13px;
+background: rgba(255, 255, 255, 1);
+padding: 32px;width: 192px; height: 102px;
+cursor: pointer;
+}
+.minicard1:hover{background-color: aquamarine;}
+.minicard2:hover{background-color: antiquewhite;}
+.minicard3:hover{background-color: aliceblue;}
+.minicard4:hover{background-color: bisque;}
+.minicard2{
+    color: rgba(14, 14, 14, 0.8);
+font-family: Fira Sans;
+font-size: 30px;
+font-weight: 700;
+text-align: left;
+box-sizing: border-box;
+border: 1px solid rgba(14, 14, 14, 0.15);
+border-radius: 13px;
+background: rgba(198, 228, 214, 1);
+padding: 32px;width: 192px; height: 102px;
+cursor: pointer;
+}
+.minicard3{
+    color: rgba(14, 14, 14, 0.8);
+font-family: Fira Sans;
+font-size: 30px;
+font-weight: 700;
+text-align: left;
+box-sizing: border-box;
+border: 1px solid rgba(14, 14, 14, 0.15);
+border-radius: 13px;
+background: rgba(255, 255, 255, 1);
+padding: 32px;width: 192px; height: 102px;
+cursor: pointer;
+}
+.minicard4{
+    color: rgba(14, 14, 14, 0.8);
+font-family: Fira Sans;
+font-size: 26px;
+font-weight: 700;
+text-align: left;
+box-sizing: border-box;
+border: 1px solid rgba(14, 14, 14, 0.15);
+border-radius: 13px;
+background: rgba(255, 255, 255, 1);
+padding: 32px;width: 192px; height: 102px;
+cursor: pointer;
+}
+.minicards{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 27px; margin-bottom: 27px;
+}
+ph{
+    width: 825px; height: 51px;
+}
+.ph{
+    width: 825px;
+    max-height: 51px;
+    color: rgba(14, 14, 14, 0.3);
+font-family: Fira Sans;
+font-size: 16px;
+font-weight: 400;
+text-align: center;
+padding: 16px 32px 16px 32px;
+margin-left: 215px; margin-bottom: 27px;
+box-sizing: border-box;
+border-bottom: .8px solid rgba(14, 14, 14, 0.15);
+background: rgba(255, 255, 255, 1);
+border-top: none; border-left: none; border-right: none;
+
+}
+.btntk{
+    width: 120px; height: 45px;
+    padding: 13px 27px 13px 27px;
+    box-sizing: border-box;
+border: .8px solid rgba(14, 14, 14, 0.1);
+border-radius: 8px;
+background: rgba(0, 106, 80, 1);
+color: rgba(255, 255, 255, 1);
+
+font-family: Fira Sans;
+font-size: 14px;
+font-weight: 600;
+text-align: center;
+cursor: pointer;
+margin-left: 570px;margin-bottom: 64px;
+}
+.btntk:hover{background-color: aquamarine;}
+.substitle{
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 32px;
+font-weight: 700;
+text-align: center;margin-bottom: 13px;
+}
+.subbd{
+    color: rgba(14, 14, 14, 0.7);
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+width: 498px; height: 38px;
+margin-bottom: 19px;
+text-align: center;
+}
+.pcsub{
+width: 480px; max-height: 44px;color: rgba(14, 14, 14, 0.3);
+
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left;
+padding: 14px 32px 14px 32px;
+border-radius: 6px 0px 0px 8px;
+background: white;
+border: none;
+}
+.btnsb{
+    color: rgba(255, 255, 255, 1);
+    
+font-family: Fira Sans;
+font-size: 14px;
+font-weight: 600;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+padding: 13px 27px 13px 27px;
+border-radius: 0px 6px 6px 0px;
+background: rgba(0, 106, 80, 1); 
+border: none;
+height: 44px;
+cursor: pointer;
+}
+.btnsb:hover{background-color: bisque;}
+
+.subform{
+    display: inline-flex;
+    gap: 0;
+    margin-bottom: 20px;
+}
+.we{
+    color: rgba(14, 14, 14, 0.7);
+font-family: Fira Sans;
+font-size: 13px;
+font-weight: 400;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+}
+.sec8{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 19px;
+background: rgba(198, 228, 214, 1);
+padding: 64px 80px 64px 80px;
+max-width: 850px; max-height: 316px;
+margin-left: 140px;margin-bottom: 104px;
+}
+.dd{
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 26px;
+font-weight: 700;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+border: 1px solid rgba(14, 14, 14, 0.1);
+border-left: none;border-right:none;border-top: none;
+width: 1000px;padding-bottom: 25px;margin-bottom: 50px;
+margin-left: 140px;
+}
+.fb, .inst, .x{ 
+    width: 19px; height: 19px;
+    cursor: pointer;
+    display:inline-block;
+    
+}
+.icons{ 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 19px;
+    margin-bottom: 50px;
+}
+body{
+    background-color: rgba(236, 236, 236, 1);
+}
